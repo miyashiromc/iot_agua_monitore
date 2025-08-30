@@ -1,0 +1,5 @@
+{
+  "name": "IoT Water Quality Dashboard",
+  "description": "A real-time dashboard to monitor water quality data (temperature and turbidity) collected from an ESP32 device and stored in Firebase Realtime Database.",
+  "requestFramePermissions": []
+}
